@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>HK Link Global</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1220; --panel:#121d30; --text:#eef4ff; --muted:#a9b8cf; --accent:#62d6b3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(circle at top right,#183a50 0,#0b1220 42%); color:var(--text); min-height:100vh; }
+    header { padding:22px 20px; max-width:980px; margin:auto; display:flex; align-items:center; gap:12px; }
+    .logo { width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#62d6b3,#8be0a5);display:grid;place-items:center;color:#09251f;font-weight:900;font-size:20px; }
+    .brand { font-weight:800; letter-spacing:.3px; font-size:20px; }
+    main { max-width:980px; margin:36px auto; padding:0 20px 60px; }
+    .hero { padding:38px 28px; border:1px solid #294057; border-radius:24px; background:linear-gradient(145deg,rgba(25,43,65,.96),rgba(15,27,44,.94)); box-shadow:0 18px 60px #0005; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:1.5px; font-size:12px; }
+    h1 { font-size:clamp(34px,8vw,58px); line-height:1.05; margin:14px 0; }
+    .lead { color:var(--muted); font-size:17px; line-height:1.7; max-width:650px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    a.btn { text-decoration:none; padding:13px 18px; border-radius:12px; font-weight:750; background:var(--accent); color:#08231e; }
+    a.secondary { background:#23364d; color:var(--text); border:1px solid #3b526b; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:18px; }
+    .card { background:rgba(18,29,48,.88); border:1px solid #293d55; border-radius:18px; padding:20px; }
+    .card h2 { font-size:17px; margin:0 0 8px; }
+    .card p { color:var(--muted); line-height:1.6; margin:0; font-size:14px; }
+    .notice { margin-top:18px; border-left:3px solid #e7b85b; background:#2b281e; color:#f1dfb7; padding:15px 17px; border-radius:8px; line-height:1.6; font-size:14px; }
+    footer { color:#8293aa; text-align:center; padding:28px 16px; font-size:12px; }
+  </style>
+</head>
+<body>
+  <header><div class="logo">HK</div><div class="brand">HK Link Global</div></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">CONNECT • EXPLORE • STAY INFORMED</div>
+      <h1>连接世界，<br>从这里开始。</h1>
+      <p class="lead">欢迎来到 HK Link Global。这里是项目官方网站，用于发布项目介绍、使用说明和后续版本信息。</p>
+      <div class="actions">
+        <a class="btn" href="#about">了解项目</a>
+        <a class="btn secondary" href="https://github.com/realjbt/hkl1nk">查看 GitHub 项目</a>
+      </div>
+    </section>
+    <section class="grid" id="about">
+      <article class="card"><h2>🌍 全球化方向</h2><p>项目目标是提供清晰、易用的跨设备访问入口。实际可用地区和网络能力取决于后续部署的服务节点。</p></article>
+      <article class="card"><h2>📱 面向 Android</h2><p>后续将完善 Android 客户端方案、安装说明和版本发布页面。</p></article>
+      <article class="card"><h2>🔒 安全与透明</h2><p>请只使用可信服务。不要在网页或未知应用中输入密码、验证码或敏感个人信息。</p></article>
+    </section>
+    <div class="notice"><strong>当前版本说明：</strong>这是官方网站的初始展示页，不是 VPN/代理客户端，也不会自动建立网络隧道。要实现真实连接，还需要合法、可靠的服务器节点、客户端程序和安全配置。</div>
+  </main>
+  <footer>© 2026 HK Link Global · Project information</footer>
+</body>
+</html>
